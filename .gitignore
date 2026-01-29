@@ -1,0 +1,6 @@
+# IDE
+.idea/
+
+# Compiled class files
+*.class
+out/
